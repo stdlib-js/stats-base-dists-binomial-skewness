@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-03)
+## Unreleased (2026-12-10)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`c88f8cc`](https://github.com/stdlib-js/stdlib/commit/c88f8cc1615cb606522a19004cd8246a5a680fdd) - **chore:** clean-up [(#17296)](https://github.com/stdlib-js/stdlib/pull/17296) _(by Philipp Burckhardt)_
 -   [`343d077`](https://github.com/stdlib-js/stdlib/commit/343d07745df9fd08b45af2e5328cee1ec0e860b9) - **refactor:** use `constants/float64/nan` in `stats/base/dists/binomial/skewness` [(#17089)](https://github.com/stdlib-js/stdlib/pull/17089) _(by Kartik)_
 -   [`c3350e9`](https://github.com/stdlib-js/stdlib/commit/c3350e9687ff3594def277c280a813afb3ad24df) - **test:** migrate `stats/base/dists/binomial/skewness` to ULP-based assertions [(#15427)](https://github.com/stdlib-js/stdlib/pull/15427) _(by Athan Reines)_
 -   [`8448f5a`](https://github.com/stdlib-js/stdlib/commit/8448f5a44bad7e305d50ac9e92ba195bac863389) - **chore:** ensure consistent use of semicolons [(#11170)](https://github.com/stdlib-js/stdlib/pull/11170) _(by Philipp Burckhardt, Athan Reines)_
